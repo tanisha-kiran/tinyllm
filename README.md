@@ -129,3 +129,7 @@ This ensures Pylance resolves `torch` and `tokenizers` correctly and eliminates 
 - No GPU support configured (runs on CPU by default)
 - No chat history — each prompt is treated independently
 - Sequence is truncated to `max_seq_len` during generation to prevent RoPE index overflow
+
+---
+video demo - https://x.com/tk09090005/status/2048852019402899903
+---
